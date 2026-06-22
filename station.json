@@ -1,0 +1,22 @@
+{
+  "web11": true,
+  "pack": "BETA",
+  "purpose": "transport network and reconstruction engine",
+  "archiveId": "eleven-loop-web11-1782107828",
+  "sha256": "6f59f527acca8d033ebe7d993670190989f53408352844c80993c1b1060fda4a",
+  "law": "No station owns the archive. The archive exists through the route.",
+  "route": ["A","T","I","N","MAZE","M","ME","ONUS","E","D","ELEVEN"],
+  "stations": {
+    "A": "arrival gateway",
+    "T": "temporal observatory",
+    "I": "identity archive",
+    "N": "naming beacon",
+    "MAZE": "reconstruction engine",
+    "M": "mutation laboratory",
+    "ME": "balance station",
+    "ONUS": "witness observatory",
+    "E": "exit portal",
+    "D": "delivery terminal",
+    "ELEVEN": "continuity monument"
+  }
+}
